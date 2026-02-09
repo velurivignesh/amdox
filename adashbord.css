@@ -1,0 +1,98 @@
+/* ================= RESET & BODY ================= */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f8;
+}
+
+/* ================= HEADER ================= */
+header {
+    background-color: #0a66c2;
+    color: white;
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 18px;
+    font-size: 15px;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* ================= DASHBOARD SECTION ================= */
+.dashboard {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.dashboard h1 {
+    margin-bottom: 5px;
+    color: #222;
+}
+
+.dashboard p {
+    color: #555;
+    margin-bottom: 30px;
+    font-size: 15px;
+}
+
+/* ================= DASHBOARD CARDS ================= */
+.dashboard-cards {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.dash-card {
+    background-color: white;
+    width: 230px;
+    margin: 15px;
+    padding: 22px;
+    border-radius: 6px;
+    text-align: center;
+}
+
+.dash-card h3 {
+    margin-top: 0;
+    color: #0a66c2;
+}
+
+.dash-card p {
+    font-size: 14px;
+    color: #444;
+}
+
+/* ================= CARD LINK ================= */
+.dash-card a {
+    display: inline-block;
+    margin-top: 12px;
+    color: #0a66c2;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.dash-card a:hover {
+    text-decoration: underline;
+}
+
+/* ================= FOOTER ================= */
+footer {
+    background-color: #222;
+    color: white;
+    text-align: center;
+    padding: 12px;
+    margin-top: 40px;
+    font-size: 14px;
+}

@@ -1,0 +1,67 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f4f6f8;
+}
+
+header {
+    background: #0a66c2;
+    color: white;
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav a {
+    color: white;
+    margin-left: 15px;
+    text-decoration: none;
+}
+
+.hero {
+    text-align: center;
+    padding: 60px;
+    background: white;
+}
+
+.search-box {
+    text-align: center;
+    padding: 20px;
+}
+
+.search-box input {
+    padding: 10px;
+    margin: 5px;
+    width: 200px;
+}
+
+.search-box button {
+    padding: 10px 20px;
+    background: #0a66c2;
+    color: white;
+    border: none;
+}
+
+.job-card {
+    background: white;
+    margin: 20px auto;
+    padding: 20px;
+    width: 60%;
+    border-radius: 5px;
+}
+
+.form-container {
+    background: white;
+    width: 300px;
+    margin: 60px auto;
+    padding: 20px;
+    border-radius: 5px;
+}
+
+footer {
+    text-align: center;
+    padding: 10px;
+    background: #222;
+    color: white;
+}

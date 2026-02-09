@@ -1,0 +1,100 @@
+/* ================= RESET & BODY ================= */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f8;
+}
+
+/* ================= HEADER ================= */
+header {
+    background-color: #0a66c2;
+    color: white;
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 18px;
+    font-size: 15px;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* ================= PAGE TITLE ================= */
+.page-title {
+    background-color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.page-title h1 {
+    margin-bottom: 8px;
+    color: #222;
+}
+
+.page-title p {
+    color: #555;
+    font-size: 16px;
+}
+
+/* ================= JOB LIST ================= */
+.job-list {
+    padding: 30px 10px;
+}
+
+/* ================= JOB CARD ================= */
+.job-card {
+    background-color: white;
+    width: 65%;
+    margin: 15px auto;
+    padding: 20px;
+    border-radius: 6px;
+}
+
+.job-card h3 {
+    margin-top: 0;
+    color: #0a66c2;
+}
+
+.job-card p {
+    margin: 6px 0;
+    font-size: 14px;
+    color: #444;
+}
+
+/* ================= APPLY BUTTON ================= */
+.job-card a {
+    display: inline-block;
+    margin-top: 12px;
+    padding: 8px 15px;
+    background-color: #0a66c2;
+    color: white;
+    text-decoration: none;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+.job-card a:hover {
+    background-color: #084a9e;
+}
+
+/* ================= FOOTER ================= */
+footer {
+    background-color: #222;
+    color: white;
+    text-align: center;
+    padding: 12px;
+    margin-top: 40px;
+    font-size: 14px;
+}

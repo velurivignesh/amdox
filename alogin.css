@@ -1,0 +1,100 @@
+/* ================= RESET & BODY ================= */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f8;
+}
+
+/* ================= HEADER ================= */
+header {
+    background-color: #0a66c2;
+    color: white;
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 18px;
+    font-size: 15px;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* ================= FORM CONTAINER ================= */
+.form-container {
+    background-color: white;
+    width: 360px;
+    margin: 60px auto;
+    padding: 25px;
+    border-radius: 6px;
+    text-align: center;
+}
+
+.form-container h2 {
+    margin-bottom: 20px;
+    color: #222;
+}
+
+/* ================= INPUTS & SELECT ================= */
+.form-container input,
+.form-container select {
+    width: 90%;
+    padding: 10px;
+    margin: 8px 0;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+/* ================= BUTTON ================= */
+.form-container button {
+    width: 95%;
+    padding: 10px;
+    background-color: #0a66c2;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    margin-top: 10px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.form-container button:hover {
+    background-color: #084a9e;
+}
+
+/* ================= FORM TEXT ================= */
+.form-text {
+    margin-top: 15px;
+    font-size: 14px;
+}
+
+.form-text a {
+    color: #0a66c2;
+    text-decoration: none;
+}
+
+.form-text a:hover {
+    text-decoration: underline;
+}
+
+/* ================= FOOTER ================= */
+footer {
+    background-color: #222;
+    color: white;
+    text-align: center;
+    padding: 12px;
+    margin-top: 40px;
+    font-size: 14px;
+}

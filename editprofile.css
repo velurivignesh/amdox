@@ -1,0 +1,106 @@
+/* ================= RESET & BODY ================= */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f8;
+}
+
+/* ================= HEADER ================= */
+header {
+    background-color: #0a66c2;
+    color: white;
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 18px;
+    font-size: 15px;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* ================= PAGE TITLE ================= */
+.page-title {
+    background-color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.page-title h1 {
+    margin-bottom: 8px;
+    color: #222;
+}
+
+.page-title p {
+    color: #555;
+    font-size: 16px;
+}
+
+/* ================= PROFILE FORM ================= */
+.profile-form {
+    padding: 30px 10px;
+}
+
+.profile-form form {
+    background-color: white;
+    width: 380px;
+    margin: auto;
+    padding: 25px;
+    border-radius: 6px;
+}
+
+/* ================= FORM ELEMENTS ================= */
+.profile-form label {
+    display: block;
+    margin-top: 12px;
+    font-size: 14px;
+    color: #333;
+}
+
+.profile-form input[type="text"],
+.profile-form input[type="email"],
+.profile-form input[type="file"] {
+    width: 95%;
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+/* ================= BUTTON ================= */
+.profile-form button {
+    margin-top: 18px;
+    width: 100%;
+    padding: 10px;
+    background-color: #0a66c2;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.profile-form button:hover {
+    background-color: #084a9e;
+}
+
+/* ================= FOOTER ================= */
+footer {
+    background-color: #222;
+    color: white;
+    text-align: center;
+    padding: 12px;
+    margin-top: 40px;
+    font-size: 14px;
+}
